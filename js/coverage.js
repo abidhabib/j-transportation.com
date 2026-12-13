@@ -36,7 +36,7 @@
       trailsG.appendChild(trail);
       const g = document.createElementNS(NS, 'g');
       g.setAttribute('class', 'mtruck');
-      g.innerHTML = '<circle class="mt-glow" r="4.5"/><rect class="mt-body" x="-5.2" y="-1.7" width="7" height="3.4" rx=".5"/><rect class="mt-cab" x="2.2" y="-1.6" width="2.9" height="3.2" rx=".7"/>';
+      g.innerHTML = '<circle class="mt-glow" r="6.5"/><rect class="mt-body" x="-7.4" y="-2.4" width="10" height="4.8" rx=".7"/><rect class="mt-stripe" x="-7.4" y=".9" width="10" height=".7"/><rect class="mt-cab" x="3.1" y="-2.3" width="4.1" height="4.6" rx="1"/><rect class="mt-win" x="5.4" y="-1.7" width="1.3" height="3.4" rx=".3"/>';
       trucksG.appendChild(g);
       trucks.push({
         ln, len, tl, trail, g, out,
