@@ -14,9 +14,14 @@ Static site (HTML/CSS/JS, no build step) ready for GitHub Pages.
 - **Services**: adjust the five service cards to what you actually haul.
 - Add MC / DOT numbers and office address to the footer if you want them shown.
 
+## Coverage map
+- Origin states: IL, IN, WI, MI, KY, MO, OH. The map in `#coverage` is inline SVG built from us-atlas (public-domain US Census shapes).
+- Hub cities per state are listed in the `.board__data` list in `index.html`; lanes and trucks are animated by `js/coverage.js`.
+
 ## Files
 - `index.html` — all content
 - `css/style.css` — design & animations
+- `js/coverage.js` — Midwest map: trucks on lanes, hub flashes, split-flap origin board, 3D tilt
 - `js/main.js` — intro, hero light streaks, trailer-door reveals, odometers, pinned truck lane, route line, tabs, testimonials, quote form
 - `assets/img/` — processed logo (light/dark) and leader photos
 - `assets/` — original uploads

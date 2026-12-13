@@ -247,6 +247,9 @@
     .to(heroFades, { y: 0, opacity: 1, duration: 1.1, stagger: 0.1 }, '-=1.0')
     .to('.nav', { y: 0, opacity: 1, duration: 1 }, '<')
     .add(() => { if (lenis) lenis.start(); $('.intro').style.display = 'none'; speedBoost = 5; }, '-=1.6');
+  // safety net: never leave the intro covering the page (throttled tabs, slow devices)
+  setTimeout(() => { if (tl.progress() < 1) tl.progress(1); }, 4000);
+  addEventListener('scroll', () => { if (tl.progress() < 0.6) tl.progress(1); }, { once: true, passive: true });
 
   /* hero scroll: push in, lift copy */
   if (!reduce) G.to('.hero__media img', { scale: 1.18, yPercent: 6, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
